@@ -5,7 +5,7 @@
 
 **Founder & Owner:** Ryan Sharma  
 **HQ:** Ambala Cantt, Haryana, India  
-**License:** \u00A9 HackVerse by Ryan Sharma. All rights reserved.
+**License:** HackVerse by Ryan Sharma. All rights reserved.
 
 ---
 
