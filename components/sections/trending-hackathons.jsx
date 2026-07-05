@@ -38,7 +38,7 @@ export function TrendingHackathons() {
           <Inbox className="mx-auto h-8 w-8 text-muted-foreground" />
           <p className="mt-3 font-medium">No trending hackathons right now</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            New events are indexed hourly \u2014 the feed will refresh shortly.
+            New events are indexed hourly 2014 the feed will refresh shortly.
           </p>
         </div>
       ) : (
