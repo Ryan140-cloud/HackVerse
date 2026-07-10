@@ -1,4 +1,4 @@
-// HackVerse Prisma schema \u2014 PostgreSQL (Neon/Supabase-ready).
+// HackVerse Prisma schema - PostgreSQL (Neon/Supabase-ready).
 // Swap `provider` and DATABASE_URL to migrate.
 
 generator client {
@@ -12,7 +12,7 @@ datasource db {
 }
 
 // -----------------------------------------------------------------------
-// AUTH \u2014 NextAuth v5 core tables
+// AUTH - NextAuth v5 core tables
 // -----------------------------------------------------------------------
 
 enum Role {
@@ -94,7 +94,7 @@ model PasswordResetToken {
 }
 
 // -----------------------------------------------------------------------
-// DOMAIN \u2014 hackathons, categories, organizers, bookmarks
+// DOMAIN - hackathons, categories, organizers, bookmarks
 // -----------------------------------------------------------------------
 
 enum HackathonStatus {

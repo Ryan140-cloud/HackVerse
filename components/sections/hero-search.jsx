@@ -37,7 +37,7 @@ export function HeroSearch() {
             variant="outline"
             className="mb-6 gap-1.5 border-primary/30 bg-primary/5 px-3 py-1 text-primary"
           >
-            <Sparkles className="h-3.5 w-3.5" /> Live in beta · June 2025
+            <Sparkles className="h-3.5 w-3.5" /> Live in beta · June 2026
           </Badge>
           <h1 className="text-balance font-[Space_Grotesk] text-5xl font-bold tracking-tight md:text-7xl">
             Every hackathon,{' '}
